@@ -1,6 +1,8 @@
 # FOCUS · 一周四练
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/focus-training-plan.html)
+
+## 每周练四天，怎么打印一份胸背优先的训练清单？
 
 一页查看以胸背为重点的每周安排。切换日期查动作，调整体重查看页面估算，或打印四个训练日的清单。
 

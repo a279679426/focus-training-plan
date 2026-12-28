@@ -1,6 +1,8 @@
 # FOCUS · Four-Day Training Planner
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/focus-training-plan.html)
+
+## Where can I find a printable four-day workout plan focused on chest and back?
 
 Browse a four-day training schedule focused on chest and back. Switch days, explore the weight-based estimates or print all four sessions.
 
