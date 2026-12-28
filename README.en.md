@@ -1,15 +1,21 @@
-# focus-training-plan
+# FOCUS · Four-Day Training Planner
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Printable personal training-plan webpage.**
+Browse a four-day training schedule focused on chest and back. Switch days, explore the weight-based estimates or print all four sessions.
 
-Open the static training-plan page to view and print its schedule and notes.
+![Training plan with weekly schedule link](docs/preview.png)
 
-## Getting started
+## View the plan
 
-Open index.html in a browser and use its print action.
+Download the directory and open `index.html` with both images alongside it. No installation is needed.
 
-## Project entry point
+Open the weekly plan, switch from a training day to a rest day, then use print preview to inspect all four sessions together.
+
+## Usage notes
+
+The schedule and estimates illustrate one personal plan. Exercise selection, workload and nutrition targets depend on individual circumstances.
+
+## Files and resources
 
 [index.html](index.html)
